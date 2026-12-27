@@ -1,0 +1,12 @@
+name: hugo-check
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: latest
+          extended: true
+      - run: hugo version && hugo --gc --minify --printI18nWarnings --printPathWarnings
