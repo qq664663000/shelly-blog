@@ -1,4 +1,7 @@
-baseURL = "https://ezpm1pw1-hugo-shelly-spark.apps-6.websson.cloud/"
+baseURL = "/"
+languageCode = "zh-CN"
 title = "Shelly安全实验室"
 [params]
   description = "逆向工程、代码审计、APT 分析与 AI 工具实测。记录攻防一线的真实笔记，不讲空话，只上干货。"
+[taxonomies]
+  category = "categories"
